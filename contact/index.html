@@ -143,13 +143,12 @@ footer a { color: var(--white); }
 </main>
 
 <div class="wave" aria-hidden="true"><svg viewBox="0 0 1800 80" preserveAspectRatio="none"><path fill="#1668dc" d="M0 40 C 150 5 300 75 450 40 S 750 5 900 40 S 1200 75 1350 40 S 1650 5 1800 40 V80 H0 Z"/></svg><svg viewBox="0 0 1800 80" preserveAspectRatio="none"><path fill="#1668dc" d="M0 40 C 150 5 300 75 450 40 S 750 5 900 40 S 1200 75 1350 40 S 1650 5 1800 40 V80 H0 Z"/></svg></div>
-<footer>&copy; <span id="yr">2026</span> Pureview Exteriors. Website by <a href="https://www.anchor-digital.co.uk" target="_blank" rel="noopener">Anchor Digital Solutions</a>.</footer>
+<footer>&copy; <a href="https://www.anchor-digital.co.uk" target="_blank" rel="noopener">Anchor Digital Solutions</a>. All Rights Reserved.</footer>
 
 <script>
 (function () {
   "use strict";
-  var y = document.getElementById("yr"); if (y) y.textContent = new Date().getFullYear();
-  var reduce = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+    var reduce = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
   var cv = document.querySelector("canvas[data-water]");
   if (!cv || !cv.getContext) return;
   var ctx = cv.getContext("2d"), w = 0, h = 0, drops = [];
