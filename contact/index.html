@@ -1,0 +1,194 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Pureview Exteriors | Contact &amp; Links</title>
+<meta name="description" content="Call, WhatsApp, email or follow Pureview Exteriors: window cleaning, pressure washing and gutter cleaning across Bournemouth, Christchurch and Poole.">
+<meta name="theme-color" content="#06163a">
+<meta name="format-detection" content="telephone=no">
+<meta property="og:title" content="Pureview Exteriors | Contact &amp; Links">
+<meta property="og:description" content="Window cleaning, pressure washing and gutter cleaning across Bournemouth, Christchurch and Poole.">
+<meta property="og:image" content="https://www.pureviewexteriors.co.uk/assets/logo-emblem.jpg">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Albert+Sans:wght@400;600;700&family=Barlow+Condensed:ital,wght@1,700&display=swap">
+<style>
+:root {
+  --navy: #06163a; --deep: #0b2a66; --blue: #1668dc; --blue-hi: #3d8bff;
+  --sky: #cfe8fb; --mist: #eef6fd; --white: #ffffff;
+  --display: "Barlow Condensed", "Arial Narrow", Impact, sans-serif;
+  --body: "Albert Sans", "Segoe UI", Helvetica, Arial, sans-serif;
+}
+*, *::before, *::after { box-sizing: border-box; }
+html, body { margin: 0; min-height: 100%; }
+body {
+  font-family: var(--body); color: var(--white); line-height: 1.5;
+  background: radial-gradient(120% 70% at 80% 0%, #1b56b8 0%, var(--deep) 40%, var(--navy) 80%) fixed, var(--navy);
+  min-height: 100vh; min-height: 100dvh; display: flex; flex-direction: column; overflow-x: hidden;
+}
+canvas[data-water] { position: fixed; inset: 0; width: 100%; height: 100%; pointer-events: none; z-index: 0; }
+main { position: relative; z-index: 1; flex: 1; width: 100%; max-width: 520px; margin-inline: auto; padding: max(36px, env(safe-area-inset-top)) 20px 40px; text-align: center; }
+:focus-visible { outline: 3px solid var(--blue-hi); outline-offset: 3px; border-radius: 6px; }
+
+/* Logo pane with sheen, as on the main site */
+.pane { position: relative; margin: 0 auto 22px; max-width: 360px; border-radius: 14px; padding: 8px;
+  background: linear-gradient(140deg, rgba(255,255,255,.35), rgba(255,255,255,.06));
+  box-shadow: 0 34px 70px -30px rgba(0,0,0,.75), inset 0 0 0 1px rgba(255,255,255,.35); }
+.pane img { display: block; width: 100%; height: auto; border-radius: 8px; }
+.pane::after { content: ""; position: absolute; inset: 8px; border-radius: 8px; pointer-events: none;
+  background: linear-gradient(105deg, transparent 40%, rgba(255,255,255,.5) 50%, transparent 60%);
+  background-size: 300% 100%; animation: sheen 7s ease-in-out infinite; }
+@keyframes sheen { 0%, 55% { background-position: 130% 0; } 100% { background-position: -60% 0; } }
+
+/* Wordmark */
+.brand { display: inline-grid; justify-items: center; line-height: 1; text-decoration: none; }
+.brand-name { font-family: var(--display); font-style: italic; font-weight: 700; font-size: 3rem; letter-spacing: .02em; text-transform: uppercase;
+  background: linear-gradient(180deg, var(--white) 35%, var(--sky) 60%, var(--blue-hi) 100%); -webkit-background-clip: text; background-clip: text; color: transparent; padding-inline: 6px; }
+.brand-sub { color: var(--white); font-weight: 700; font-size: .9rem; letter-spacing: .42em; padding-left: .42em; text-transform: uppercase; margin-top: 4px; }
+.tag { margin: 14px auto 6px; color: #d6e6fb; font-size: 1rem; max-width: 34ch; }
+.areas { margin: 0 0 28px; font-weight: 700; font-size: .78rem; letter-spacing: .16em; text-transform: uppercase; color: var(--sky); }
+
+/* Quick action row */
+.quick { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; margin-bottom: 14px; }
+.btn { display: inline-flex; align-items: center; justify-content: center; gap: 10px; min-height: 56px; padding: 12px 18px; border-radius: 8px;
+  font-family: var(--display); font-style: italic; font-weight: 700; font-size: 1.3rem; letter-spacing: .05em; text-transform: uppercase;
+  text-decoration: none; color: var(--white); position: relative; overflow: hidden; transition: transform .2s, box-shadow .2s, background .2s; }
+.btn svg { width: 22px; height: 22px; flex: none; }
+.btn::after { content: ""; position: absolute; inset: 0; background: linear-gradient(110deg, transparent 35%, rgba(255,255,255,.45) 50%, transparent 65%); transform: translateX(-120%); transition: transform .6s; }
+.btn:hover::after { transform: translateX(120%); }
+.btn:hover { transform: translateY(-2px); }
+.btn-call { background: var(--blue); box-shadow: 0 12px 26px -10px rgba(22,104,220,.95); }
+.btn-wa { background: #1fa855; box-shadow: 0 12px 26px -10px rgba(31,168,85,.9); }
+
+/* Link cards */
+.links { list-style: none; margin: 0; padding: 0; display: grid; gap: 12px; }
+.link { display: flex; align-items: center; gap: 14px; min-height: 74px; padding: 12px 16px 12px 12px; border-radius: 12px; text-align: left; text-decoration: none; color: var(--white);
+  background: linear-gradient(140deg, rgba(255,255,255,.16), rgba(255,255,255,.05)); box-shadow: inset 0 0 0 1px rgba(255,255,255,.22), 0 18px 34px -24px rgba(0,0,0,.8);
+  backdrop-filter: blur(6px); -webkit-backdrop-filter: blur(6px); position: relative; overflow: hidden; transition: transform .25s, background .25s, box-shadow .25s; }
+.link::before { content: ""; position: absolute; inset: 0; background: linear-gradient(110deg, transparent 35%, rgba(255,255,255,.22) 50%, transparent 65%); transform: translateX(-120%); transition: transform .7s; }
+.link:hover { transform: translateY(-3px); background: linear-gradient(140deg, rgba(255,255,255,.24), rgba(255,255,255,.08)); box-shadow: inset 0 0 0 1px rgba(207,232,251,.55), 0 24px 40px -24px rgba(0,0,0,.9); }
+.link:hover::before { transform: translateX(120%); }
+.ico { width: 50px; height: 50px; border-radius: 12px; display: grid; place-items: center; flex: none; box-shadow: inset 0 0 0 1px rgba(255,255,255,.25); }
+.ico svg { width: 26px; height: 26px; }
+.ico-blue { background: var(--blue); } .ico-wa { background: #1fa855; } .ico-mail { background: var(--deep); }
+.ico-web { background: linear-gradient(160deg, var(--blue-hi), var(--deep)); } .ico-fb { background: #1877f2; }
+.ico-ig { background: radial-gradient(circle at 30% 107%, #fdf497 0%, #fd5949 45%, #d6249f 60%, #285aeb 90%); }
+.txt { flex: 1; min-width: 0; display: grid; }
+.txt strong { font-family: var(--display); font-style: italic; font-weight: 700; font-size: 1.45rem; letter-spacing: .03em; text-transform: uppercase; line-height: 1.05; }
+.txt span { font-size: .92rem; color: #d6e6fb; overflow-wrap: break-word; }
+.arrow { width: 22px; height: 22px; flex: none; color: var(--sky); transition: transform .25s; }
+.link:hover .arrow { transform: translateX(4px); }
+
+.note { margin-top: 26px; color: var(--sky); font-size: .9rem; }
+.note strong { color: var(--white); }
+
+/* Staggered entrance */
+.rise { opacity: 0; transform: translateY(18px); animation: rise .7s cubic-bezier(.2,.7,.2,1) forwards; animation-delay: calc(var(--i, 0) * 80ms + 120ms); }
+@keyframes rise { to { opacity: 1; transform: none; } }
+
+/* Wave footer, matching the main site */
+.wave { position: relative; width: 100%; height: 70px; overflow: hidden; pointer-events: none; z-index: 1; flex: none; }
+.wave svg { position: absolute; bottom: 0; left: 0; width: 200%; height: 100%; animation: drift 16s linear infinite; }
+.wave svg:nth-child(2) { animation-duration: 24s; animation-direction: reverse; opacity: .5; }
+@keyframes drift { to { transform: translateX(-50%); } }
+footer { position: relative; z-index: 2; text-align: center; background: var(--blue); padding: 6px 20px max(16px, env(safe-area-inset-bottom)); font-size: .8rem; color: rgba(255,255,255,.85); }
+footer a { color: var(--white); }
+
+@media (max-width: 380px) { .brand-name { font-size: 2.5rem; } .btn { font-size: 1.15rem; padding-inline: 10px; } }
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation: none !important; transition: none !important; }
+  .rise { opacity: 1; transform: none; }
+}
+</style>
+</head>
+<body>
+<canvas data-water aria-hidden="true"></canvas>
+<main>
+  <div class="pane rise" style="--i:0"><img src="logo.jpg" width="720" height="382" alt="Pureview Exteriors logo"></div>
+  <a class="brand rise" style="--i:1" href="https://www.pureviewexteriors.co.uk" aria-label="Pureview Exteriors website"><span class="brand-name">PureView</span><span class="brand-sub">Exteriors</span></a>
+  <p class="tag rise" style="--i:2">Window cleaning, pressure washing and gutter cleaning and clearing. Free, no obligation quotes.</p>
+  <p class="areas rise" style="--i:2">Bournemouth &middot; Christchurch &middot; Poole</p>
+
+
+  <ul class="links">
+    <li class="rise" style="--i:4"><a class="link" href="tel:+447743972243">
+      <span class="ico ico-blue"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z"/></svg></span>
+      <span class="txt"><strong>Call us</strong><span>07743 972243</span></span>
+      <svg class="arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></a></li>
+    <li class="rise" style="--i:5"><a class="link" href="https://wa.me/447743972243" target="_blank" rel="noopener">
+      <span class="ico ico-wa"><svg viewBox="0 0 24 24" fill="#fff" aria-hidden="true"><path d="M17.5 14.4c-.3-.1-1.8-.9-2-1-.3-.1-.5-.1-.7.1-.2.3-.8 1-.9 1.2-.2.2-.3.2-.6.1-.3-.1-1.3-.5-2.4-1.5-.9-.8-1.5-1.8-1.7-2.1-.2-.3 0-.5.1-.6l.4-.5c.2-.2.2-.3.3-.5.1-.2 0-.4 0-.5l-.9-2.2c-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.5s1.1 2.9 1.2 3.1c.1.2 2.1 3.2 5.1 4.5.7.3 1.3.5 1.7.6.7.2 1.4.2 1.9.1.6-.1 1.8-.7 2-1.4.2-.7.2-1.3.2-1.4-.1-.1-.3-.2-.6-.3zM12 21.8c-1.8 0-3.5-.5-5-1.4l-.4-.2-3.7 1 1-3.6-.2-.4A9.8 9.8 0 1 1 12 21.8zm8.4-18.2A11.8 11.8 0 0 0 1.7 17.8L0 24l6.4-1.7A11.8 11.8 0 0 0 23.8 12c0-3.2-1.2-6.1-3.4-8.4z"/></svg></span>
+      <span class="txt"><strong>WhatsApp us</strong><span>07743 972243</span></span>
+      <svg class="arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></a></li>
+    <li class="rise" style="--i:6"><a class="link" href="mailto:Pureview.exteriors@outlook.com?subject=Quote%20request">
+      <span class="ico ico-mail"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg></span>
+      <span class="txt"><strong>Email us</strong><span>Pureview.exteriors<wbr>@outlook.com</span></span>
+      <svg class="arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></a></li>
+    <li class="rise" style="--i:7"><a class="link" href="https://www.pureviewexteriors.co.uk" target="_blank" rel="noopener">
+      <span class="ico ico-web"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18"/></svg></span>
+      <span class="txt"><strong>Visit our website</strong><span>www.pureviewexteriors.co.uk</span></span>
+      <svg class="arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></a></li>
+    <li class="rise" style="--i:8"><a class="link" href="https://www.facebook.com/share/16Rad3BAotR/?mibextid=wwXIfr" target="_blank" rel="noopener">
+      <span class="ico ico-fb"><svg viewBox="0 0 24 24" fill="#fff" aria-hidden="true"><path d="M13.5 21v-7.5H16l.4-3h-2.9V8.6c0-.9.3-1.5 1.5-1.5h1.5V4.4c-.3 0-1.2-.1-2.2-.1-2.2 0-3.8 1.4-3.8 3.9v2.3H8v3h2.5V21h3z"/></svg></span>
+      <span class="txt"><strong>Facebook</strong><span>Follow our latest jobs</span></span>
+      <svg class="arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></a></li>
+    <li class="rise" style="--i:9"><a class="link" href="https://www.instagram.com/pureview.exteriors/" target="_blank" rel="noopener">
+      <span class="ico ico-ig"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r=".6" fill="#fff"/></svg></span>
+      <span class="txt"><strong>Instagram</strong><span>@pureview.exteriors</span></span>
+      <svg class="arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></a></li>
+  </ul>
+
+  <p class="note rise" style="--i:10"><strong>Free quotes</strong> &middot; Friendly local service &middot; Fast response</p>
+</main>
+
+<div class="wave" aria-hidden="true"><svg viewBox="0 0 1800 80" preserveAspectRatio="none"><path fill="#1668dc" d="M0 40 C 150 5 300 75 450 40 S 750 5 900 40 S 1200 75 1350 40 S 1650 5 1800 40 V80 H0 Z"/></svg><svg viewBox="0 0 1800 80" preserveAspectRatio="none"><path fill="#1668dc" d="M0 40 C 150 5 300 75 450 40 S 750 5 900 40 S 1200 75 1350 40 S 1650 5 1800 40 V80 H0 Z"/></svg></div>
+<footer>&copy; <span id="yr">2026</span> Pureview Exteriors. Website by <a href="https://www.anchor-digital.co.uk" target="_blank" rel="noopener">Anchor Digital Solutions</a>.</footer>
+
+<script>
+(function () {
+  "use strict";
+  var y = document.getElementById("yr"); if (y) y.textContent = new Date().getFullYear();
+  var reduce = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+  var cv = document.querySelector("canvas[data-water]");
+  if (!cv || !cv.getContext) return;
+  var ctx = cv.getContext("2d"), w = 0, h = 0, drops = [];
+  var dpr = Math.min(window.devicePixelRatio || 1, 1.5);
+  function make(anywhere) {
+    var bubble = Math.random() < 0.35;
+    var r = bubble ? 3 + Math.random() * 9 : 4 + Math.random() * 15;
+    return { b: bubble, r: r, x: Math.random() * w, y: anywhere ? Math.random() * h : (bubble ? h + r : -r),
+      v: (bubble ? -1 : 1) * (0.12 + Math.random() * 0.35) * (r / 9), p: Math.random() * 6.28, a: 0.3 + Math.random() * 0.45 };
+  }
+  function size() {
+    w = window.innerWidth; h = window.innerHeight;
+    cv.width = w * dpr; cv.height = h * dpr; ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+    var n = Math.round(Math.min(40, w / 22)); drops = [];
+    for (var i = 0; i < n; i++) drops.push(make(true));
+  }
+  function drawOne(d) {
+    var x = d.x + Math.sin(d.p) * (d.b ? 6 : 1.5), y = d.y, r = d.r;
+    ctx.save(); ctx.globalAlpha = d.a;
+    if (!d.b) { ctx.translate(x, y); ctx.scale(1, 1.18); ctx.translate(-x, -y); }
+    var g = ctx.createRadialGradient(x - r * .35, y - r * .4, r * .1, x, y, r);
+    g.addColorStop(0, "rgba(255,255,255,.75)"); g.addColorStop(.35, "rgba(160,210,255,.22)");
+    g.addColorStop(.85, "rgba(40,110,220,.18)"); g.addColorStop(1, "rgba(220,240,255,.55)");
+    ctx.fillStyle = g; ctx.beginPath(); ctx.arc(x, y, r, 0, 6.2832); ctx.fill();
+    ctx.fillStyle = "rgba(255,255,255,.85)"; ctx.beginPath();
+    ctx.ellipse(x - r * .38, y - r * .42, r * .2, r * .12, -.6, 0, 6.2832); ctx.fill(); ctx.restore();
+  }
+  function frame() {
+    ctx.clearRect(0, 0, w, h);
+    for (var i = 0; i < drops.length; i++) {
+      var d = drops[i]; d.y += d.v; d.p += .012;
+      if (d.y > h + 30 || d.y < -30) drops[i] = make(false);
+      drawOne(d);
+    }
+    if (!reduce) requestAnimationFrame(frame);
+  }
+  size(); frame();
+  window.addEventListener("resize", function () { size(); if (reduce) frame(); });
+})();
+</script>
+</body>
+</html>
